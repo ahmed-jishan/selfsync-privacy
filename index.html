@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — SelfSync</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #6366f1;
+      --border: #334155;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 1rem;
+      padding: 2.5rem;
+      border: 1px solid var(--border);
+    }
+    h1 {
+      font-size: 1.875rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: #fff;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.875rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 1.25rem;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+    p { margin-bottom: 1rem; color: var(--text); }
+    ul {
+      margin: 0.75rem 0 1rem 1.25rem;
+      color: var(--text);
+    }
+    li { margin-bottom: 0.5rem; }
+    .highlight {
+      background: rgba(99, 102, 241, 0.1);
+      border-left: 3px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 0.5rem 0.5rem 0;
+      margin: 1rem 0;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(99, 102, 241, 0.15);
+      color: var(--accent);
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-right: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.875rem;
+    }
+    th, td {
+      padding: 0.75rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .footer {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 640px) {
+      .container { padding: 1.5rem; }
+      h1 { font-size: 1.5rem; }
+    }
+  </style>
+<base target="_blank">
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Last updated: June 2026 &nbsp;|&nbsp; Effective immediately</p>
+
+    <div class="highlight">
+      <strong>🔒 Local-First Commitment:</strong> SelfSync is designed as a <strong>100% offline, local-first</strong> application. We do not operate backend servers, and we do not collect, store, or process your personal data on any remote server. All your data remains exclusively on your device unless you explicitly choose to back it up.
+    </div>
+
+    <h2>1. Introduction</h2>
+    <p>
+      This Privacy Policy describes how <strong>SelfSync</strong> ("we", "our", or "the App") handles information when you use our personal life management application. We are committed to protecting your privacy and ensuring transparency about how your data is managed.
+    </p>
+
+    <h2>2. Information We Do NOT Collect</h2>
+    <p>
+      SelfSync operates on a strict <strong>zero-server architecture</strong>. We do not collect, transmit, or store any of the following on our servers:
+    </p>
+    <ul>
+      <li>Your tasks, to-do lists, or productivity data</li>
+      <li>Your prayer (Namaz) records or religious activity</li>
+      <li>Your financial transactions, income, expenses, or loan details</li>
+      <li>Your wallet balances or savings goals</li>
+      <li>Your location history</li>
+      <li>Your biometric data (fingerprints or face ID)</li>
+      <li>Usage analytics, crash reports, or behavioral tracking</li>
+      <li>Advertising identifiers or tracking cookies</li>
+    </ul>
+
+    <h2>3. Data Stored Locally on Your Device</h2>
+    <p>
+      All data created within SelfSync is stored <strong>locally</strong> on your device using the browser's <code>localStorage</code> API and native device storage (when running as an Android app via Capacitor). This includes:
+    </p>
+    <table>
+      <thead>
+        <tr><th>Data Category</th><th>Purpose</th><th>Storage Location</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Tasks & To-Dos</td><td>Task management functionality</td><td>Device localStorage</td></tr>
+        <tr><td>Prayer Records</td><td>Namaz tracking & streaks</td><td>Device localStorage</td></tr>
+        <tr><td>Financial Records</td><td>Money management & budgeting</td><td>Device localStorage</td></tr>
+        <tr><td>App Settings</td><td>Theme, language, currency, PIN</td><td>Device localStorage</td></tr>
+        <tr><td>Location Coordinates</td><td>Prayer time calculation only</td><td>Device localStorage</td></tr>
+      </tbody>
+    </table>
+
+    <h2>4. Optional Third-Party Services</h2>
+    <p>
+      SelfSync integrates with the following third-party services <strong>only when you explicitly enable them</strong>:
+    </p>
+
+    <h3>4.1 Google OAuth & Google Drive Backup</h3>
+    <ul>
+      <li><strong>What it does:</strong> Allows you to sign in with your Google account and optionally back up your app data to your personal Google Drive (<code>appDataFolder</code> scope).</li>
+      <li><strong>Data shared:</strong> Only your app data (tasks, prayer records, financial data) is uploaded to <strong>your own</strong> Google Drive in an isolated app data folder. We do not access any other Google Drive files.</li>
+      <li><strong>Scopes requested:</strong> <code>profile</code>, <code>email</code>, <code>https://www.googleapis.com/auth/drive.appdata</code></li>
+      <li><strong>When:</strong> Only when you manually trigger a backup from Settings.</li>
+    </ul>
+
+    <h3>4.2 Adhan Library (Prayer Time Calculation)</h3>
+    <ul>
+      <li><strong>What it does:</strong> Calculates Islamic prayer times based on your device's latitude and longitude.</li>
+      <li><strong>Data shared:</strong> <strong>None.</strong> The Adhan library performs all calculations locally on your device. No location data is sent to any external server.</li>
+    </ul>
+
+    <h2>5. Permissions Explained</h2>
+    <p>SelfSync requests the following Android permissions, each with a clear purpose:</p>
+    <table>
+      <thead>
+        <tr><th>Permission</th><th>Purpose</th><th>Required?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Location (GPS)</td><td>Calculate accurate prayer times for your area</td><td>Optional</td></tr>
+        <tr><td>Biometric / Fingerprint</td><td>Optional app lock for security</td><td>Optional</td></tr>
+        <tr><td>Local Notifications</td><td>Prayer time reminders (if enabled)</td><td>Optional</td></tr>
+        <tr><td>Internet</td><td>Google Drive backup & prayer time library resources</td><td>Only for backup</td></tr>
+      </tbody>
+    </table>
+    <p><em>All permissions are optional. The app functions fully without granting any of them, though some features will be limited.</em></p>
+
+    <h2>6. Data Security</h2>
+    <p>
+      Since all data is stored locally on your device, security is primarily governed by your device's operating system:
+    </p>
+    <ul>
+      <li><strong>Device Encryption:</strong> Data is protected by your device's built-in encryption (Android File-Based Encryption).</li>
+      <li><strong>App Lock:</strong> Optional PIN or biometric lock prevents unauthorized access to the app.</li>
+      <li><strong>No Network Exposure:</strong> Because there is no backend server, there is no risk of server-side data breaches.</li>
+      <li><strong>Google Drive Backup:</strong> If enabled, data is encrypted in transit (HTTPS/TLS) and stored in your private Google Drive app data folder.</li>
+    </ul>
+
+    <h2>7. Data Retention & Deletion</h2>
+    <p>
+      You have complete control over your data:
+    </p>
+    <ul>
+      <li><strong>Retention:</strong> Data persists on your device until you delete it or uninstall the app.</li>
+      <li><strong>Deletion:</strong> You can clear all data from the app's Settings menu, or uninstall the app to remove all local data.</li>
+      <li><strong>Google Drive Backup:</strong> You can delete backup data from your Google Drive settings at any time.</li>
+    </ul>
+
+    <h2>8. Children's Privacy</h2>
+    <p>
+      SelfSync is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided us with information, please contact us so we can assist in removing it.
+    </p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. We will notify you of any material changes by updating the "Last updated" date at the top of this policy. Continued use of the app after such changes constitutes acceptance of the updated policy.
+    </p>
+
+    <h2>10. Contact Us</h2>
+    <p>
+      If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact us:
+    </p>
+    <div class="highlight">
+      📧 <strong>Email:</strong> <a href="mailto:arianmd29@gmail.com">arianmd29@gmail.com</a><br>
+      🐙 <strong>GitHub:</strong> <a href="https://github.com/ahmed-jishan/amar-zone-dev">github.com/ahmed-jishan/amar-zone-dev</a>
+    </div>
+
+    <p style="margin-top: 1.5rem;">
+      <span class="badge">GDPR Compliant</span>
+      <span class="badge">CCPA Ready</span>
+      <span class="badge">No Tracking</span>
+      <span class="badge">Open Source</span>
+    </p>
+
+    <div class="footer">
+      <p>© 2026 SelfSync. All rights reserved.</p>
+      <p>Built with ❤️ by <a href="https://github.com/ahmed-jishan">Ahmed Jishan</a></p>
+    </div>
+  </div>
+</body>
+</html>
